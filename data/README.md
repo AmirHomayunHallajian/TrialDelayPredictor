@@ -1,0 +1,3 @@
+# README
+
+Synthetic demonstration documentation.
